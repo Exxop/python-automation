@@ -1,0 +1,6 @@
+Okay, we are here
+Manipulating File Positions:
+In file handling, it’s often necessary to manipulate the position of the file pointer within a file. Python provides methods to move the file pointer to a specific location, retrieve the current position, or determine the size of the file. Let’s explore these file position manipulation techniques:
+Moving the File Pointer to a Specific Position: The seek() method allows us to move the file pointer to a specific position within the file. It takes two arguments: the offset (number of bytes to move) and the whence parameter that specifies the reference point for seeking. Here's an example:
+In the above snippet, we move the file pointer to the end of the file using seek(0, 2), which means to seek relative to the end of the file with an offset of 0. Then we use tell() to retrieve the current position, which represents the size of the file.
+By manipulating the file positions, you can navigate through files and perform specific operations at desired locations. This is especially useful when working with large files or when you need to read or write data at specific offsets.

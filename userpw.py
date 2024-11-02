@@ -32,9 +32,12 @@ def olduser():
     pwd = input('passwd: ')
     passwd = db.get(name)
     if str(passwd) == pwd:
-        print('User logged in succcessfully')
+        # print('User logged in succcessfully')
+        pass
     else:
         print('login incorrect')
+        return
+    print(f'welcome back, {name}')
        
 def showmenu():
     """ This is the main menu function for the application """

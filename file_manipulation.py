@@ -33,7 +33,7 @@ def overwrite_file():
 
 
 def write_multiple_lines():
-    """ This method takes a list of strings as inpu and write each string as a separate line to the file"""
+    """ This method takes a list of strings as input and write each string as a separate line to the file"""
     try:
         with open(filename, 'w') as f:
             write = input('\n>> ')
